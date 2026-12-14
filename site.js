@@ -135,16 +135,14 @@ function render(time) {
     s = scrollY / h;
   x += (tx - x) * 0.065;
   y += (ty - y) * 0.065;
-  const offset = x * w * 0.036 + Math.sin(s * 5) * w * 0.105;
+  const offset = Math.sin(s * 5) * w * 0.105;
   figure.style.transform =
     "translate3d(calc(-50% + " +
     offset +
     "px)," +
-    (y * 14 + scrollY * 0.22) +
+    scrollY * 0.22 +
     "px,0) perspective(1100px) rotateY(" +
-    (-x * 11 + s * 12) +
-    "deg) rotateX(" +
-    y * 4 +
+    s * 12 +
     "deg) scale(" +
     (1 + s * 0.19) +
     ")";
