@@ -496,12 +496,17 @@ footer a:last-child {
   }
   nav {
     left: auto;
-    right: 5vw;
+    position: static;
     transform: none;
     gap: 5vw;
     font-size: 14px;
   }
-  .contact,
+  .contact {
+    gap: 3px;
+    font-size: 14px;
+    padding: 12px 0;
+  }
+  nav a[href="#home"],
   .scroll {
     display: none;
   }
@@ -651,4 +656,9 @@ footer a:last-child {
   canvas {
     display: none;
   }
+}
+@media (max-width: 370px) {
+  nav { gap: 3vw; }
+  .contact svg { display: none; }
+  nav, .contact { font-size: 13px; }
 }
